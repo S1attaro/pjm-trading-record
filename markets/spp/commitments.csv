@@ -1,2 +1,3 @@
 sealed_file,market,rule,trade_date,decided_at,sha256
 SPP_v4_2026-12-01.json,SPP,SPP v4,2026-12-01,2026-11-30 07:45,221b49174b277f5b34127da4e7cae8e4ecad51811e23bb7dbd3dfc7438fcb150
+SPP_v4_2026-12-02.json,SPP,SPP v4,2026-12-02,2026-12-01 07:45,392dabc86ae18bc309cd150a787b5ee6da16d5571dc06d068e5b3153989d7d3e
