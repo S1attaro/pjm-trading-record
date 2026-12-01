@@ -14,7 +14,7 @@ decides, and which way it trades, is private.
 **Rules tracked here:** PJM v1, PJM v2. Locked for the whole 2026-27 winter. This market is decided and
 scored on its own: no other market's data or results feed into it.
 
-**Proof:** 2 decisions sealed so far, listed in [`commitments.csv`](commitments.csv) with their
+**Proof:** 4 decisions sealed so far, listed in [`commitments.csv`](commitments.csv) with their
 SHA-256 fingerprints. Each one is timestamped in the Bitcoin blockchain through OpenTimestamps
 (proofs in the main [`timestamps/`](../../timestamps/) folder). Season totals are posted
 here and in the main README after each season ends (winter: March 1, 2027; summer: October 1).
