@@ -14,7 +14,7 @@ is used in another. Each folder has a short explanation and that market's finger
 
 | Market | Rules | Decisions sealed |
 |---|---|---|
-| [PJM](markets/pjm/README.md) | PJM v1, PJM v2 | 6 |
+| [PJM](markets/pjm/README.md) | PJM v1, PJM v2 | 8 |
 | [New York](markets/new-york/README.md) | NY v3 | 4 |
 | [SPP](markets/spp/README.md) | SPP v4 | 3 |
 | [MISO](markets/miso/README.md) | MISO v4 | 3 |
@@ -23,9 +23,9 @@ is used in another. Each folder has a short explanation and that market's finger
 
 ## Season results (per MW, after a $0.75/MWh trading cost)
 
-19 decisions sealed so far. Season totals are posted when the season ends (winter 2026-27: March 1, 2027).
+21 decisions sealed so far. Season totals are posted when the season ends (winter 2026-27: March 1, 2027).
 
-Updated 2026-12-02.
+Updated 2026-12-03.
 
 ## How it can be checked
 
