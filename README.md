@@ -16,14 +16,14 @@ is used in another. Each folder has a short explanation and that market's finger
 |---|---|---|
 | [PJM](markets/pjm/README.md) | PJM v1, PJM v2 | 36 |
 | [New York](markets/new-york/README.md) | NY v3 | 18 |
-| [SPP](markets/spp/README.md) | SPP v4 | 17 |
-| [MISO](markets/miso/README.md) | MISO v4 | 17 |
-| [California](markets/california/README.md) | California v4 | 17 |
+| [SPP](markets/spp/README.md) | SPP v4 | 18 |
+| [MISO](markets/miso/README.md) | MISO v4 | 18 |
+| [California](markets/california/README.md) | California v4 | 18 |
 
 
 ## Season results (per MW, after a $0.75/MWh trading cost)
 
-105 decisions sealed so far. Season totals are posted when the season ends (winter 2026-27: March 1, 2027).
+108 decisions sealed so far. Season totals are posted when the season ends (winter 2026-27: March 1, 2027).
 
 Updated 2026-12-17.
 
